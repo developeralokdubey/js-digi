@@ -1,0 +1,22 @@
+function - it is the block of code for reusibility code. ise call kare ke use kiya jata hai 
+
+............
+
+js me bydefault agar variable difine nahi kiye hai too vo lega golobal leta hai
+
+
+......
+
+var fuction me use karte hai aur let and const har jagah jar sakte hai 
+
+...
+
+const update nahi kar sakte hai  reassign nhi kar sskte hai aur let ko kar sakte hai reassign nhi kr skte hai update h 
+ basically const hi use kare ketwords ke liye 
+ ..........
+ very imp - agar hame bss function ke value ko print karana hai kahi store nahi karna hai too hai console.log kar lenge 
+
+ but best way hota  hai ki ham retun kare isse ham function ke bahar value ko use kar sakte hai 
+ kahi variable me store karke displey bhi kara skte hai 
+ ....
+
